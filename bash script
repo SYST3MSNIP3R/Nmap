@@ -58,3 +58,18 @@ case "$option" in
         echo "Invalid option selected."
         ;;
 esac
+
+
+Explanation
+Prompt for Scan Type: The script prompts the user to select the type of Nmap scan they want to perform.
+Prompt for Target: The script asks for the target IP or hostname to scan.
+Case Statement: Based on the user's selection, the script executes the corresponding Nmap command.
+Stealth Scan (SYN Scan): nmap -sS
+Aggressive Scan: nmap -A
+All Port Scan: nmap -p-
+Specific Port Scan: nmap -p
+Service Version Detection: nmap -sV
+Operating System Detection: nmap -O
+Script Scan: nmap -sC
+Ping Scan: nmap -sn
+You can save this script to a file, make it executable, and run it to perform various Nmap scans interactively. Make sure you have Nmap installed on your system.
